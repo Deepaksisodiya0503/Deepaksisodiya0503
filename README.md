@@ -4,7 +4,11 @@
 - 🌱 I’m currently learning **Linux, embaded system , SQL,**
 
 - 📫 How to reach me **sisodiyadeepak936@gmail.com**
+## 🌐 Portfolio
 
+Explore my projects and experience in Embedded Systems, IoT, ESP32, and Firmware Development.
+
+**[Visit My Portfolio](https://deepak-portfolio-bice.vercel.app)**
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/deepak-sisodiya" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="deepak-sisodiya" height="30" width="40" /></a>
